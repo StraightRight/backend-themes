@@ -1,0 +1,281 @@
+{
+  "name": "backend-themes",
+  "displayName": "Backend Themes",
+  "description": "A curated collection of VSCode themes, based on colors of backend frameworks",
+  "version": "1.0.0",
+  "private": true,
+  "publisher": "StraightRight",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StraightRight/backend-themes"
+  },
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "spring",
+    "laravel",
+    "symfony",
+    "django",
+    "rails",
+    "nestjs",
+    "dotnet",
+    "fastapi",
+    "backend",
+    "theme",
+    "color-theme",
+    "pastel",
+    "high contrast",
+    "accessibility",
+    "wcag"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Spring Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/spring-dark-color-theme.json"
+      },
+      {
+        "label": "Laravel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/laravel-dark-color-theme.json"
+      },
+      {
+        "label": "Symfony Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/symfony-dark-color-theme.json"
+      },
+      {
+        "label": "Django Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/django-dark-color-theme.json"
+      },
+      {
+        "label": "Rails Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rails-dark-color-theme.json"
+      },
+      {
+        "label": "NestJS Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nestjs-dark-color-theme.json"
+      },
+      {
+        "label": "ASP.NET Core Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dotnet-dark-color-theme.json"
+      },
+      {
+        "label": "FastAPI Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fastapi-dark-color-theme.json"
+      },
+      {
+        "label": "Spring Light",
+        "uiTheme": "vs",
+        "path": "./themes/spring-light-color-theme.json"
+      },
+      {
+        "label": "Laravel Light",
+        "uiTheme": "vs",
+        "path": "./themes/laravel-light-color-theme.json"
+      },
+      {
+        "label": "Symfony Light",
+        "uiTheme": "vs",
+        "path": "./themes/symfony-light-color-theme.json"
+      },
+      {
+        "label": "Django Light",
+        "uiTheme": "vs",
+        "path": "./themes/django-light-color-theme.json"
+      },
+      {
+        "label": "Rails Light",
+        "uiTheme": "vs",
+        "path": "./themes/rails-light-color-theme.json"
+      },
+      {
+        "label": "NestJS Light",
+        "uiTheme": "vs",
+        "path": "./themes/nestjs-light-color-theme.json"
+      },
+      {
+        "label": "ASP.NET Core Light",
+        "uiTheme": "vs",
+        "path": "./themes/dotnet-light-color-theme.json"
+      },
+      {
+        "label": "FastAPI Light",
+        "uiTheme": "vs",
+        "path": "./themes/fastapi-light-color-theme.json"
+      },
+      {
+        "label": "Spring Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/spring-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Laravel Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/laravel-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Symfony Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/symfony-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Django Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/django-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Rails Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rails-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "NestJS Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nestjs-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "ASP.NET Core Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dotnet-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "FastAPI Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/fastapi-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Spring Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/spring-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Laravel Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/laravel-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Symfony Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/symfony-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Django Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/django-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Rails Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/rails-pastel-light-color-theme.json"
+      },
+      {
+        "label": "NestJS Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/nestjs-pastel-light-color-theme.json"
+      },
+      {
+        "label": "ASP.NET Core Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/dotnet-pastel-light-color-theme.json"
+      },
+      {
+        "label": "FastAPI Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/fastapi-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Spring High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/spring-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Laravel High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/laravel-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Symfony High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/symfony-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Django High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/django-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Rails High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/rails-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "NestJS High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/nestjs-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "ASP.NET Core High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/dotnet-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "FastAPI High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/fastapi-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Spring High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/spring-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Laravel High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/laravel-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Symfony High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/symfony-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Django High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/django-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Rails High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/rails-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "NestJS High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/nestjs-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "ASP.NET Core High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/dotnet-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "FastAPI High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/fastapi-high-contrast-light-color-theme.json"
+      }
+    ]
+  }
+}
