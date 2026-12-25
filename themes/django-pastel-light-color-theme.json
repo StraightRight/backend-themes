@@ -100,7 +100,20 @@
     "terminalCursor.foreground": "#308263",
     "textLink.foreground": "#308263",
     "textLink.activeForeground": "#27684F",
-    "gitDecoration.modifiedResourceForeground": "#308263"
+    "gitDecoration.modifiedResourceForeground": "#308263",
+    "scmGraph.historyItemRefColor": "#308263",
+    "scmGraph.historyItemRemoteRefColor": "#1E72C6",
+    "scmGraph.historyItemBaseRefColor": "#3E2940",
+    "scmGraph.foreground1": "#3E2E04",
+    "scmGraph.foreground2": "#6C728A",
+    "scmGraph.foreground3": "#665A00",
+    "scmGraph.foreground4": "#1A3F85",
+    "scmGraph.foreground5": "#0F5642",
+    "scmGraph.historyItemHoverLabelForeground": "#F9FCFD",
+    "scmGraph.historyItemHoverDefaultLabelForeground": "#F9FCFD",
+    "scmGraph.historyItemHoverDefaultLabelBackground": "#75737D",
+    "scmGraph.historyItemHoverAdditionsForeground": "#3D6930",
+    "scmGraph.historyItemHoverDeletionsForeground": "#9B4C44"
   },
   "tokenColors": [
     {

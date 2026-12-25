@@ -122,7 +122,20 @@
     "editor.lineHighlightBorder": "#B2000088",
     "editor.wordHighlightStrongBorder": "#8F0000",
     "statusBar.debuggingBorder": "#000000",
-    "editor.selectionForeground": "#000000"
+    "editor.selectionForeground": "#000000",
+    "scmGraph.historyItemRefColor": "#B20000",
+    "scmGraph.historyItemRemoteRefColor": "#0600A2",
+    "scmGraph.historyItemBaseRefColor": "#003C3C",
+    "scmGraph.foreground1": "#5A12FC",
+    "scmGraph.foreground2": "#066642",
+    "scmGraph.foreground3": "#24606C",
+    "scmGraph.foreground4": "#3C2A18",
+    "scmGraph.foreground5": "#30235A",
+    "scmGraph.historyItemHoverLabelForeground": "#FFFFFF",
+    "scmGraph.historyItemHoverDefaultLabelForeground": "#FFFFFF",
+    "scmGraph.historyItemHoverDefaultLabelBackground": "#595959",
+    "scmGraph.historyItemHoverAdditionsForeground": "#1E6610",
+    "scmGraph.historyItemHoverDeletionsForeground": "#A2302D"
   },
   "tokenColors": [
     {
