@@ -2,7 +2,7 @@
   "name": "backend-themes",
   "displayName": "Backend Themes",
   "description": "A curated collection of VSCode themes, based on colors of backend frameworks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "publisher": "StraightRight",
   "license": "MIT",

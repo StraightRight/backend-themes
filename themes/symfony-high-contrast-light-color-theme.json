@@ -108,7 +108,21 @@
     "contrastActiveBorder": "#000000",
     "editor.findMatchBorder": "#000000",
     "editor.selectionHighlightBorder": "#4F5A69",
-    "editor.wordHighlightBorder": "#4F5A69"
+    "editor.wordHighlightBorder": "#4F5A69",
+    "checkbox.border": "#4F5A69",
+    "editor.findMatchHighlightBorder": "#4F5A69",
+    "editorOverviewRuler.border": "#4F5A69",
+    "inputValidation.errorBorder": "#4F5A69",
+    "menu.border": "#4F5A69",
+    "notifications.border": "#4F5A69",
+    "statusBar.noFolderBorder": "#4F5A69",
+    "tab.activeBorder": "#4F5A69",
+    "terminal.border": "#4F5A69",
+    "widget.border": "#4F5A69",
+    "editor.lineHighlightBorder": "#4F5A6988",
+    "editor.wordHighlightStrongBorder": "#3D4652",
+    "statusBar.debuggingBorder": "#000000",
+    "editor.selectionForeground": "#000000"
   },
   "tokenColors": [
     {
@@ -215,7 +229,7 @@
         "punctuation"
       ],
       "settings": {
-        "foreground": "#0C241E"
+        "foreground": "#19312A"
       }
     },
     {

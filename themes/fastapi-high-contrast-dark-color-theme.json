@@ -108,7 +108,21 @@
     "contrastActiveBorder": "#FFFFFF",
     "editor.findMatchBorder": "#FFFFFF",
     "editor.selectionHighlightBorder": "#00A899",
-    "editor.wordHighlightBorder": "#00A899"
+    "editor.wordHighlightBorder": "#00A899",
+    "checkbox.border": "#00A899",
+    "editor.findMatchHighlightBorder": "#00A899",
+    "editorOverviewRuler.border": "#00A899",
+    "inputValidation.errorBorder": "#00A899",
+    "menu.border": "#00A899",
+    "notifications.border": "#00A899",
+    "statusBar.noFolderBorder": "#00A899",
+    "tab.activeBorder": "#00A899",
+    "terminal.border": "#00A899",
+    "widget.border": "#00A899",
+    "editor.lineHighlightBorder": "#00A89988",
+    "editor.wordHighlightStrongBorder": "#00C7B4",
+    "statusBar.debuggingBorder": "#FFFFFF",
+    "editor.selectionForeground": "#FFFFFF"
   },
   "tokenColors": [
     {
