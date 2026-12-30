@@ -199,7 +199,13 @@
         "entity.name.class",
         "entity.name.type",
         "support.class",
-        "entity.other.inherited-class"
+        "entity.other.inherited-class",
+        "storage.type.java",
+        "storage.type.generic.java",
+        "storage.type.object.array.java",
+        "support.type.primitive",
+        "support.type.builtin",
+        "support.type.python"
       ],
       "settings": {
         "foreground": "#305A84"

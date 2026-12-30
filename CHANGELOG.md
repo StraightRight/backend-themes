@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Source Control graph colors (`scmGraph.*`) for every theme.
 
+### Fixed
+
+- Java classes and built-in types (such as TypeScript `string` and Python `str`) now use the type color instead of the keyword color.
+
 ## [1.0.1] - 2026-12-25
 
 ### Fixed
@@ -32,5 +36,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Attributes follow the variable colour, avoiding a functions-vs-attributes
   collision.
 
+[Unreleased]: https://github.com/StraightRight/backend-themes/compare/v1.0.1...HEAD
 [1.0.1]: https://github.com/StraightRight/backend-themes/releases/tag/v1.0.1
 [1.0.0]: https://github.com/StraightRight/backend-themes/releases/tag/v1.0.0
