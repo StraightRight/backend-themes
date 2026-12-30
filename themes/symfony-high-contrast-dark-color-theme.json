@@ -103,7 +103,7 @@
     "terminalCursor.foreground": "#8A97A8",
     "textLink.foreground": "#8A97A8",
     "textLink.activeForeground": "#A7B1BE",
-    "gitDecoration.modifiedResourceForeground": "#8A97A8",
+    "gitDecoration.modifiedResourceForeground": "#E2C08D",
     "contrastBorder": "#8A97A8",
     "contrastActiveBorder": "#FFFFFF",
     "editor.findMatchBorder": "#FFFFFF",

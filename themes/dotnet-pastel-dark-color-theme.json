@@ -100,7 +100,7 @@
     "terminalCursor.foreground": "#917DD9",
     "textLink.foreground": "#917DD9",
     "textLink.activeForeground": "#A998E1",
-    "gitDecoration.modifiedResourceForeground": "#917DD9",
+    "gitDecoration.modifiedResourceForeground": "#E2C08D",
     "scmGraph.historyItemRefColor": "#917DD9",
     "scmGraph.historyItemRemoteRefColor": "#EAE47E",
     "scmGraph.historyItemBaseRefColor": "#849078",
