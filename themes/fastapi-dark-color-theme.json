@@ -154,7 +154,12 @@
         "keyword",
         "keyword.control",
         "storage",
-        "storage.type"
+        "storage.type",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.instanceof",
+        "keyword.operator.type.php",
+        "keyword.operator.logical.python"
       ],
       "settings": {
         "foreground": "#00998B"
